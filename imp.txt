@@ -1,0 +1,7 @@
+socket.io: in many server they don't support socket api library so we use "socket.io".when we load websocket in browser this time "io" 
+loaded.
+
+In public/js/socket.io.js file we write client side code.
+
+Files:
+Here index.html is client code and server.js server sid code.
